@@ -31,6 +31,7 @@ Pas de base locale : essai **à blanc** sur la prod puis application.
   sans `--linked` — refusés par le hook Claude.
 - Politique `using (true)`, `auth.uid() is not null`, ou `to public` : un compte d'une autre app lirait les paris.
 - Modifier ou renommer une migration déjà appliquée ; toucher aux schémas ou tables d'autres apps (`house`,
-  `finitopipo`, `tahiti`, tables `tahitrip_*` / `dinos` encore dans `public`).
+  `finitopipo`, `ranquet` et ses RPC `public.ranquet_*`). Les apps en pause ont été retirées de la base le 2026-12-21
+  (exports dans `~/projects/_exports-bdd/2026-12-21/`).
 - `float` pour de l'argent dans du nouveau code ; `timestamp` sans fuseau ; `select('*')`.
 - Supprimer des données ou toucher à la sécurité sans un oui de Rémi.
