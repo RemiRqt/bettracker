@@ -5,7 +5,7 @@
 
 ## Avant de coder
 
-1. Lire `docs/regles/` : `qualite.md`, `securite.md`, `bdd.md`, `outils.md`, `design.md` (règles reprises de
+1. Lire `docs/regles/` : `qualite.md`, `securite.md`, `bdd.md`, `outils.md`, `design.md`, `quotas.md` (règles reprises de
    `~/projects/_app-template` le 2026-11-13, adaptées).
 2. **`npm run verifier` → `VERIFIER OK`** avant tout commit/push (garde-fous, typecheck, lint, format, tests, knip,
    build).
