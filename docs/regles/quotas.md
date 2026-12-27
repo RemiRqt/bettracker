@@ -46,6 +46,8 @@ possible côté base, sans que l'utilisateur attende jamais**.
 
 ## Dans BetTracker
 
+- **App en pause depuis le 27/12/2026** : les trois crons sont coupés (`resolve-bets` et `calendar-odds` désactivés dans
+  `cron.job`, `daily-summary` retiré de `vercel.json`, `30 13 * * *`). À la reprise, les réactiver.
 - Les crons (`resolve-bets` 16 h-22 h toutes les 30 min, `calendar-odds` 10 h et 11 h, `daily-summary` via Vercel)
   restent calés sur les heures de match ; ne pas les élargir sans besoin.
 - `odds_cache` / `team_mappings.cached_fixtures` : cache partagé, relu avant tout appel à une API externe payante.
